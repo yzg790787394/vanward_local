@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "万和热水器本地接入",
+        "description": "填写热水器IP（非浴控IP）。fId留空将自动监听广播获取（约6秒）；广播地址留空默认取热水器网段的.255。",
+        "data": {
+          "heater_ip": "热水器IP地址",
+          "f_id": "设备fId（留空自动发现）",
+          "broadcast_addr": "广播地址（留空自动推导）"
+        }
+      }
+    },
+    "error": {
+      "invalid_ip": "IP地址格式不正确",
+      "no_broadcast": "6秒内未收到该IP的状态广播。请确认：IP是热水器而非浴控、热水器已开机并绑定浴控、HA与热水器在同一二层网络；或手动填写抓包JSON中的fId。"
+    },
+    "abort": {
+      "already_configured": "该设备已配置"
+    }
+  }
+}

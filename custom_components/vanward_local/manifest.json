@@ -1,0 +1,11 @@
+{
+  "domain": "vanward_local",
+  "name": "Vanward Local 万和热水器本地控制",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/yzg790787394?tab=repositories",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "1.5.3"
+}
